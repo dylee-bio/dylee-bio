@@ -48,4 +48,3 @@
 - Email: teapond030@snu.ac.kr
 
 공동연구 및 환자 유래 오가노이드 모델 관련 문의를 환영합니다.
-python scripts/17b_depmap_ERBB2_CN_Supp.py data/ERBB2_Copy_Number_WGS_Public_26Q3_log2.csv data/ERBB2_Expression_Short-read_Public_26Q3.csv results/figures/SuppFig_ERBB2_CN
